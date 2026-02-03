@@ -6,6 +6,11 @@ import { Register } from './pages/Register';
 import { Home } from './pages/Home';
 import { Assets } from './pages/Assets';
 import { Liabilities } from './pages/Liabilities';
+import { Allocation } from './pages/Allocation';
+import { Accounts } from './pages/Accounts';
+import { Bills } from './pages/Bills';
+import { Transactions } from './pages/Transactions';
+import { TransactionForm } from './pages/TransactionForm';
 import { ProtectedRoute } from './components/Layout';
 import './index.css';
 
@@ -40,6 +45,46 @@ const App: FC = () => {
             element={
               <ProtectedRoute>
                 <Liabilities />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/allocation"
+            element={
+              <ProtectedRoute>
+                <Allocation />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/accounts"
+            element={
+              <ProtectedRoute>
+                <Accounts />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/bills"
+            element={
+              <ProtectedRoute>
+                <Bills />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/transactions"
+            element={
+              <ProtectedRoute>
+                <Transactions />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/transactions/new"
+            element={
+              <ProtectedRoute>
+                <TransactionForm />
               </ProtectedRoute>
             }
           />

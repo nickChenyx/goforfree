@@ -176,6 +176,22 @@ export const Home: React.FC = () => {
           <div className="text-white font-medium">管理负债</div>
           <div className="text-sm text-[#999999]">添加或编辑负债</div>
         </Link>
+        <Link
+          to="/accounts"
+          className="bg-[#1A1A1A] border border-[#2A2A2A] rounded-xl p-4 hover:border-[#3A3A3A] transition-colors"
+        >
+          <div className="text-2xl mb-2">🏦</div>
+          <div className="text-white font-medium">管理账户</div>
+          <div className="text-sm text-[#999999]">添加或编辑账户</div>
+        </Link>
+        <Link
+          to="/allocation"
+          className="bg-[#1A1A1A] border border-[#2A2A2A] rounded-xl p-4 hover:border-[#3A3A3A] transition-colors"
+        >
+          <div className="text-2xl mb-2">📊</div>
+          <div className="text-white font-medium">资产配置</div>
+          <div className="text-sm text-[#999999]">查看资产分布</div>
+        </Link>
       </div>
     </div>
   );

@@ -52,6 +52,7 @@ export const authApi = {
 export const assetApi = {
   getAll: () => api.get('/assets'),
   getById: (id: number) => api.get(`/assets/${id}`),
+  getByType: (type: string) => api.get(`/assets/by-type/${type}`),
   create: (data: any) => api.post('/assets', data),
   update: (id: number, data: any) => api.put(`/assets/${id}`, data),
   delete: (id: number) => api.delete(`/assets/${id}`),
@@ -66,6 +67,25 @@ export const liabilityApi = {
   update: (id: number, data: any) => api.put(`/liabilities/${id}`, data),
   delete: (id: number) => api.delete(`/liabilities/${id}`),
   getSummary: () => api.get('/liabilities/summary'),
+};
+
+// 账户相关 API
+export const accountApi = {
+  getAll: () => api.get('/accounts'),
+  getById: (id: number) => api.get(`/accounts/${id}`),
+  create: (data: any) => api.post('/accounts', data),
+  update: (id: number, data: any) => api.put(`/accounts/${id}`, data),
+  delete: (id: number) => api.delete(`/accounts/${id}`),
+};
+
+// 交易相关 API
+export const transactionApi = {
+  getAll: (params?: any) => api.get('/transactions', { params }),
+  getById: (id: number) => api.get(`/transactions/${id}`),
+  create: (data: any) => api.post('/transactions', data),
+  update: (id: number, data: any) => api.put(`/transactions/${id}`, data),
+  delete: (id: number) => api.delete(`/transactions/${id}`),
+  getSummary: (params?: any) => api.get('/transactions/summary', { params }),
 };
 
 // 格式化金额
